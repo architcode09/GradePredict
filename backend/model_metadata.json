@@ -1,0 +1,46 @@
+{
+  "model_name": "Linear Regression",
+  "features": [
+    "studytime",
+    "failures",
+    "absences",
+    "G1",
+    "G2",
+    "age",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "freetime",
+    "goout",
+    "health",
+    "higher"
+  ],
+  "target": "G3",
+  "mse": 1.357492379200322,
+  "r2_score": 0.8607945122176316,
+  "feature_importance": {
+    "studytime": 0.06567770382469054,
+    "failures": 0.09420625686851293,
+    "absences": 0.015383471726553957,
+    "G1": 0.11615644989375465,
+    "G2": 0.5279761387459184,
+    "age": 0.007405715005521776,
+    "Medu": 0.04255900746241862,
+    "Fedu": 0.015076708423999656,
+    "traveltime": 0.03238548523959486,
+    "freetime": 0.051108300497849854,
+    "goout": 0.00867251619096709,
+    "health": 0.020063575468404322,
+    "higher": 0.00332867065181353
+  },
+  "comparison": {
+    "linear_regression": {
+      "mse": 1.357492379200322,
+      "r2": 0.8607945122176316
+    },
+    "random_forest": {
+      "mse": 1.6720518640602833,
+      "r2": 0.8285376780744473
+    }
+  }
+}
